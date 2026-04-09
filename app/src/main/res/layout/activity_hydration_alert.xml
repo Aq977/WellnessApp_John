@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:textStyle="bold"
+    android:background="@color/design_default_color_secondary_variant"
+    tools:context=".HydrationAlert">
+
+<!--    textview-->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Hydraton Alert"
+        android:textAlignment="center"
+        android:textSize="30sp"/>
+
+
+<!--    imageview-->
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:src="@drawable/image1"
+        android:scaleType="fitCenter"
+        android:layout_margin="10dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/hydration_alert"
+        android:textAlignment="center"
+        android:textSize="30dp"/>
+
+
+
+
+</LinearLayout>

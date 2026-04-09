@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name">WellnessApp_John</string>
+    <string name="meditation">
+        The following are the benefits of meditation\n
+        1.It reduces stress  and Anxiety\n
+        2.Improves focus and attention\n
+        3.It enhances emotional health\n
+        4.Improves better productivity\n
+        5.Boost the immune system\n
+    </string>
+    <string name="hydration_alert">
+      The following are benefits of proper hydration\n
+        1.Proper Brain function and mood\n
+        2.Proper Physical performance\n
+        3.proper Kidney health\n
+        4.Good temperature regulation\n
+        5.proper skin health\n
+    </string>
+    <string name="start_exercise">
+        The following are the benefits of exercise\n
+        1.Disease Prevention and Management\n
+        2.Weight Control\n
+        3.Improved Sleep and Energy\n
+        4.Better Sexual Health\n
+        5.Cognitive and Longevity Benefits\n
+
+    </string>
+    <string name="daily_motivation">
+        Here are some of the daily motivations\n
+        1.Discipline Equals Opportunity\n
+        2.Focus on the Present\n
+        3.Choose Yourself: Realize your worth and make decisions based on love, not fear\n
+        4.Take Small Steps\n
+        5.Embrace Growth\n
+
+
+    </string>
+</resources>
